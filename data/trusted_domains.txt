@@ -1,0 +1,11 @@
+google.com
+github.com
+microsoft.com
+apple.com
+amazon.com
+pornhub.com
+linkedin.com
+glassdoor.com
+example.net
+kalshi.com
+the-tvapp.com

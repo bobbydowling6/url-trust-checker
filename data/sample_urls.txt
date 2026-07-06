@@ -1,0 +1,4 @@
+# Sample URLs for batch mode (url-check --batch data/sample_urls.txt)
+https://github.com
+evil.example
+https://fake-login.xyz/verify-account

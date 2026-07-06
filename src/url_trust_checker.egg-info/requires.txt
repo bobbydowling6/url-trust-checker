@@ -1,0 +1,13 @@
+tldextract
+validators
+httpx
+python-dotenv
+
+[api]
+fastapi
+uvicorn[standard]
+
+[dev]
+pytest
+fastapi
+uvicorn[standard]

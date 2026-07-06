@@ -1,0 +1,4 @@
+# Known malicious or phishing domains for local testing.
+evil.example
+malware.test
+secure-login-wellsfargo.com

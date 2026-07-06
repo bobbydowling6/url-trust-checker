@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "url-trust-checker"
+version = "0.1.0"
+description = "Check whether URLs point to trusted or high-risk sites"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "tldextract",
+    "validators",
+    "httpx",
+    "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "fastapi", "uvicorn[standard]"]
+api = ["fastapi", "uvicorn[standard]"]
+
+[project.scripts]
+url-check = "url_checker.main:main"
+url-check-api = "url_checker.api:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
